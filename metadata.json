@@ -1,0 +1,6 @@
+{
+  "name": "Predicta Analytics",
+  "description": "High-performance reporting and intelligence platform for marketing, e-commerce, and financial metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
